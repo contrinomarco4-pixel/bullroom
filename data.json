@@ -1182,5 +1182,21 @@
     "rischio_eur": 17.83,
     "stato": "aperta",
     "stop": 0
+  },
+  {
+    "n": 75,
+    "data": "2026-12-21 15:52",
+    "simbolo": "XAUUSD",
+    "direzione": "BUY",
+    "prezzo": 3631.0,
+    "sl": 3624.0,
+    "tp_totali": 3,
+    "tp_presi": 0,
+    "ingresso": "prezzo del segnale",
+    "esito": "aperta",
+    "risultato_eur": 0.0,
+    "rischio_eur": 18.72,
+    "stato": "aperta",
+    "stop": 0
   }
 ]
