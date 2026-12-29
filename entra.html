@@ -71,19 +71,29 @@ footer{color:var(--m);font-size:12px;text-align:center;padding:44px 20px 130px;m
 body.giu #barra{transform:none}body.giu #fab{bottom:92px}body.giu #chat{bottom:160px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;translate:0 0}}
 .gia{display:flex;flex-direction:column;gap:10px;margin:16px 0 4px;font-size:15px}.gia a{color:#cfd8ff;text-decoration:none}.gia b{color:#7da2ff}.pa{display:block;margin-top:14px;text-align:center}.aiuto{display:block;margin-top:12px;text-align:center;color:#cfd8ff;text-decoration:none;font-size:14px}
+#passi{scroll-margin-top:90px}
+#via{position:fixed;inset:0;z-index:40;overflow:auto;background:radial-gradient(120% 70% at 75% 0%,#13245e 0%,#05070f 60%);padding:14px 18px 40px}#via[hidden],#via [hidden]{display:none}
+.vtop{display:flex;justify-content:space-between;max-width:460px;margin:0 auto}.vtop button{background:none;border:0;color:#cfd8ff;font:600 15px inherit;padding:8px 4px;cursor:pointer}
+#vbarra{display:flex;gap:6px;max-width:460px;margin:10px auto 0}#vbarra i{flex:1;height:4px;border-radius:4px;background:#ffffff1f}#vbarra i.si{background:var(--gold)}
+.vbox{max-width:460px;margin:34px auto 0;text-align:center}.vbox h2{font-size:34px;margin:6px 0 12px}.vbox small{color:var(--gold);font-weight:800;letter-spacing:.14em}.vbox p{color:var(--m);margin:0 0 18px}
+.vbox .btn{width:100%;margin-top:12px;box-sizing:border-box;font-family:inherit;cursor:pointer;border:0;font-size:16px}.vbox .btn.o{border:1px solid #ffffff2b}
+.vbox ol{text-align:left;color:#dbe2ff;line-height:1.9;padding-left:22px}.vbox input{margin-top:10px;width:100%;box-sizing:border-box;font:700 22px inherit;text-align:center;color:#fff;background:#ffffff0f;border:1px solid #ffffff33;border-radius:14px;padding:15px}
+#serr,#verr{color:#ffb4b4;margin:8px 0 0;min-height:1em}.vn{font-size:13px;margin-top:16px}.vaiuto{display:block;margin-top:28px;color:#cfd8ff;text-decoration:none;font-size:14px}
+.trad{display:inline-block;margin:2px auto 14px;padding:11px 18px;border-radius:999px;border:1px solid #f2c23066;background:#f2c2301a;color:#ffe7a3;font-size:16px}.trad b{color:var(--gold)}
 </style></head><body>
 <canvas id="bg"></canvas><div id="prog"></div>
 <div class="warn"><b>Avvertenza sui rischi:</b> i CFD sono strumenti complessi e con la leva puoi perdere denaro rapidamente. Investi solo quello che puoi permetterti di perdere.</div>
-<header><div class="marca"><i class="logo"></i>BULL ROOM</div><a class="btn" href="https://my.bullwaves.global/it/links/go/104">Apri un conto</a></header>
+<header><div class="marca"><i class="logo"></i>BULL ROOM</div><a class="btn" href="#inizia">Inizia da qui</a></header>
 
 <div class="wrap hero">
  <div>
-  <div class="pill ent"><i></i>Bonus sul deposito</div>
+  <div class="pill ent"><i></i>Bonus tradabile</div>
   <div class="big ent" id="big" style="animation-delay:.1s">150%</div>
-  <h1 class="ent" style="animation-delay:.22s">Bonus<span>sul tuo deposito</span></h1>
+  <h1 class="ent" style="animation-delay:.22s">Bonus<span>tradabile</span></h1>
+  <p class="trad ent" style="animation-delay:.28s">⚡ Non è solo margine: <b>ci fai trading.</b></p>
   <p class="sub ent" style="animation-delay:.34s">Decidi tu quanto depositare, da 250 €. Il bonus si attiva da solo.</p>
-  <div class="cta ent" style="animation-delay:.46s"><a class="btn" href="https://my.bullwaves.global/it/links/go/104">Registrati ora →</a><a class="btn o" href="https://t.me/+LBnGQlyyZ4A2N2Nk"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 2.9 11.6c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.9l3.2-15.1c.3-1.3-.5-1.9-1.8-1.8z"/></svg> Unisciti su Telegram</a></div>
-  <p class="gia ent" style="animation-delay:.52s"><a href="https://t.me/bullroom_supporto_bot?start=fatto">Hai già aperto il conto? <b>Entra in sala →</b></a><a href="https://t.me/bullroom_supporto_bot?start=menu">💬 Supporto</a></p>
+  <div class="cta ent" style="animation-delay:.46s"><a class="btn" href="#inizia">Inizia da qui →</a><a class="btn o" href="https://t.me/+LBnGQlyyZ4A2N2Nk"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 2.9 11.6c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.9l3.2-15.1c.3-1.3-.5-1.9-1.8-1.8z"/></svg> Unisciti su Telegram</a></div>
+  <p class="gia ent" style="animation-delay:.52s"><a href="https://t.me/bullroom_supporto_bot?start=menu">💬 Supporto</a></p>
   <p class="tc">150% fino a 1.000 €, 20% sulla parte oltre. Si applicano termini e condizioni del broker.</p>
  </div>
  <div class="scena ent" style="animation-delay:.6s"><div class="tel" id="tel"><div class="sch"><div class="isola"></div>
@@ -101,20 +111,65 @@ body.giu #barra{transform:none}body.giu #fab{bottom:92px}body.giu #chat{bottom:1
 
 <section class="s wrap"><h2 class="rv">Tre passi e <em>sei dentro</em></h2><p class="intro rv">Si fa tutto dal telefono.</p>
  <div class="passi" id="passi"><i id="linea"></i>
-  <div class="passo card rv" style="overflow:visible"><b>1</b><h3>Apri il conto</h3><p>Ti registri dal mio link.</p><a class="btn pa" href="https://my.bullwaves.global/it/links/go/104">Registrati ora →</a></div>
+  <div class="passo card rv" style="overflow:visible"><b>1</b><h3>Apri il conto</h3><p>Ti registri dal nostro link.</p></div>
   <div class="passo card rv" style="overflow:visible"><b>2</b><h3>Deposita</h3><p>Almeno 250 €. Il bonus arriva da solo.</p></div>
-  <div class="passo card rv" style="overflow:visible"><b>3</b><h3>Entri in sala</h3><p>Senza abbonamento. Fatto il deposito, premi qui.</p><a class="btn pa" href="https://t.me/bullroom_supporto_bot?start=fatto">Entra in sala →</a><a class="aiuto" href="https://t.me/bullroom_supporto_bot?start=menu">💬 Serve aiuto? Supporto</a></div></div></section>
+  <div class="passo card rv" style="overflow:visible"><b>3</b><h3>Entri in sala</h3><p>Senza abbonamento. Scrivi il tuo ID e ti facciamo entrare.</p></div></div><div class="cta" style="justify-content:center;margin-top:22px"><a class="btn" href="#inizia">Inizia da qui →</a></div></section>
 
 <section class="s wrap"><h2 class="rv">Cosa trovi <em>in sala</em></h2><p class="intro rv">Sai sempre dove si entra e dove si esce.</p><div class="tre">
  <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 3v4M7 15v6M17 3v8M17 19v2"/><rect x="4" y="7" width="6" height="8" rx="1"/><rect x="14" y="11" width="6" height="8" rx="1"/></svg></div><h3>Segnali sull’oro</h3><p>Entrata, obiettivi e stop in ogni segnale.</p></div>
  <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Anche gli stop</h3><p>Nei riepiloghi ci sono pure le operazioni andate male.</p></div>
  <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><h3>Mi scrivi in privato</h3><p>Per i dubbi ti rispondo io.</p></div></div></section>
 
-<div class="wrap"><div class="fine rv"><i class="logo"></i><h2>Inizia con <em style="white-space:nowrap">BULL ROOM</em></h2><p class="intro" style="margin-bottom:0">Apri il conto, oppure guarda prima il canale.</p><div class="cta"><a class="btn" href="https://my.bullwaves.global/it/links/go/104">Apri un conto →</a><a class="btn o" href="https://t.me/+LBnGQlyyZ4A2N2Nk"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 2.9 11.6c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.9l3.2-15.1c.3-1.3-.5-1.9-1.8-1.8z"/></svg> Telegram</a></div><p class="gia" style="justify-content:center"><a href="https://t.me/bullroom_supporto_bot?start=fatto"><b>Entra in sala →</b></a><a href="https://t.me/bullroom_supporto_bot?start=menu">💬 Supporto</a></p></div></div>
+<div class="wrap"><div class="fine rv"><i class="logo"></i><h2>Inizia con <em style="white-space:nowrap">BULL ROOM</em></h2><p class="intro" style="margin-bottom:0">Apri il conto, oppure guarda prima il canale.</p><div class="cta"><a class="btn" href="#inizia">Inizia da qui →</a><a class="btn o" href="https://t.me/+LBnGQlyyZ4A2N2Nk"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 2.9 11.6c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.8.9.8s.7-.2 1-.5l2.4-2.3 4.9 3.6c.9.5 1.5.2 1.8-.9l3.2-15.1c.3-1.3-.5-1.9-1.8-1.8z"/></svg> Telegram</a></div><p class="gia" style="justify-content:center"><a href="https://t.me/bullroom_supporto_bot?start=menu">💬 Supporto</a></p></div></div>
 
 <footer>Il trading è rischioso: puoi perdere il capitale. BULL ROOM è un Introducing Broker e riceve un compenso dal broker. Bonus soggetto a termini e condizioni del broker.<p style="color:#fff;font-size:14px"><b>Non faccio consulenza finanziaria.</b></p>© 2026 BULL ROOM</footer>
 
-<div id="barra"><a class="btn" href="https://my.bullwaves.global/it/links/go/104">Prendi il bonus del 150% →</a></div>
+<div id="barra"><a class="btn" href="#inizia">Inizia da qui →</a></div>
+<div id="via" hidden role="dialog" aria-modal="true" aria-label="Inizia da qui">
+<div class="vtop"><button type="button" id="vind">← Indietro</button><button type="button" id="vchi" aria-label="Chiudi">✕</button></div>
+<div id="vbarra"><i></i><i></i><i></i></div>
+<div class="vbox">
+<div data-p="0"><h2>Da dove <em>parti?</em></h2><button type="button" class="btn" data-va="1">🆕 Apro un conto nuovo</button><button type="button" class="btn o" data-va="s">🔁 Ho già un conto</button></div>
+<div data-p="1"><small>PASSO 1 DI 3</small><h2>Apri il <em>conto</em></h2><p>Tieni la guida vicino: ti mostra dove premere.</p><a class="btn o" href="guida.pdf" target="_blank" rel="noopener">📄 Scarica la guida (PDF)</a><a class="btn" href="https://my.bullwaves.global/it/links/go/104" target="_blank" rel="noopener">Apri il conto »</a><button type="button" class="btn o" data-va="2">Ho creato il conto →</button></div>
+<div data-p="2"><small>PASSO 2 DI 3</small><h2>Fai il <em>deposito</em></h2><p>Almeno 250 €. Il bonus del 150% si attiva da solo ed è <b style="color:var(--gold)">tradabile</b>.</p><a class="btn o" href="guida.pdf" target="_blank" rel="noopener">📄 Riapri la guida</a><button type="button" class="btn" data-va="3">Ho fatto tutto →</button><p class="vn">Il trading comporta rischi: puoi perdere il capitale.</p></div>
+<div data-p="3"><small>PASSO 3 DI 3</small><h2>Il tuo <em>ID client</em></h2><ol><li>Entra nell’area clienti di Bullwaves</li><li>Premi <b>Profilo</b>, in alto a destra</li><li>Copia l’<b>ID client</b> e incollalo qui</li></ol><form id="vform" novalidate><input id="vid" inputmode="numeric" autocomplete="off" placeholder="ID client" aria-label="ID client"><p id="verr" role="alert"></p><button class="btn">Conferma →</button></form></div>
+<div data-p="4"><h2>Ci <em>sei!</em></h2><p>Scrivici per entrare in sala. Il messaggio è già pronto.</p><a class="btn" id="vparla" href="#">💬 Parla con noi</a><p class="vn">La sala è su Telegram. Non ce l’hai? <a href="https://telegram.org/dl" target="_blank" rel="noopener" style="color:var(--l);font-weight:700">Scaricalo gratis</a>, poi torna qui e premi il tasto.</p></div>
+<div data-p="s"><h2>Sposta il <em>conto</em></h2><p>Se hai già un conto con lo stesso broker non serve aprirne uno nuovo.</p>
+<ol><li>Entra nell’area clienti di Bullwaves</li><li>Premi <b>Profilo</b>, in alto a destra</li><li>Lì trovi l’<b>ID client</b>: è l’ID del conto da scrivere qui sotto</li></ol>
+<form id="sform" novalidate><input id="snome" autocomplete="given-name" placeholder="Nome" aria-label="Nome"><input id="scogn" autocomplete="family-name" placeholder="Cognome" aria-label="Cognome"><input id="sid" inputmode="numeric" autocomplete="off" placeholder="ID client" aria-label="ID client"><input id="smail" type="email" autocomplete="email" placeholder="Email del conto" aria-label="Email del conto"><p id="serr" role="alert"></p><button class="btn">Avanti →</button></form>
+<p class="vn">La password non serve mai: non scriverla.</p></div>
+<div data-p="s2"><h2>Ci <em>sei!</em></h2><p>Manda il messaggio: è già compilato.</p><a class="btn" id="vsposta" href="#">💬 Invia a noi</a><p class="vn">La sala è su Telegram. Non ce l’hai? <a href="https://telegram.org/dl" target="_blank" rel="noopener" style="color:var(--l);font-weight:700">Scaricalo gratis</a>, poi torna qui e premi il tasto.</p></div>
+<a class="vaiuto" href="https://t.me/bullroom_supporto_bot?start=menu">💬 Serve aiuto? Supporto</a>
+</div></div>
+<script>
+(function(){
+var via=document.getElementById('via'),box=via.querySelectorAll('[data-p]'),ind=document.getElementById('vind'),barre=document.querySelectorAll('#vbarra i');
+var ENTRO='Ciao, sono ___ (nome e cognome). Ho depositato ___ € e voglio entrare in Bull Room. Qual è il prossimo passo?';
+var SPOSTA='Ciao, ho già un conto e voglio spostarmi per usufruire della sala.';
+var scrivi='https://t.me/marcofx_10?text=',ora='0';
+function ricorda(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function id(t){var n=(t.match(/\d+/g)||[]).filter(function(x){return x.length>=5&&x.length<=8})[0];return !n||(n.indexOf('40')===0&&n.length>=7)?null:n}
+function parla(n){document.getElementById('vparla').href=scrivi+encodeURIComponent(ENTRO+'\nID: '+n)}
+function val(i){return document.getElementById(i).value.trim()}
+document.getElementById('sform').onsubmit=function(e){e.preventDefault();var no=val('snome'),co=val('scogn'),n=id(val('sid')),m=val('smail'),err=document.getElementById('serr');
+ err.textContent=!no||!co?'Scrivi nome e cognome.':!n?'Controlla l’ID client: lo trovi in Profilo. Non è il numero del conto.':!/^\S+@\S+\.\S+$/.test(m)?'Controlla l’email.':'';
+ if(err.textContent)return;
+ document.getElementById('vsposta').href=scrivi+encodeURIComponent(SPOSTA+'\n\nNome e cognome: '+no+' '+co+'\nID client: '+n+'\nEmail: '+m);mostra('s2')};
+function mostra(p){ora=p;box.forEach(function(b){b.hidden=b.dataset.p!==p});ind.style.visibility=p==='0'?'hidden':'visible';
+ var q=+p||0;barre.forEach(function(b,i){b.className=i<q?'si':''});document.getElementById('vbarra').style.visibility=q?'visible':'hidden';via.scrollTop=0;if(p.charAt(0)!=='s')ricorda('passo',p)}
+function apri(){var p=ricorda('passo')||'0',n=ricorda('id');if(p==='4'){if(n)parla(n);else p='3'}via.hidden=false;document.documentElement.style.overflow='hidden';mostra(p)}
+function chiudi(){via.hidden=true;document.documentElement.style.overflow=''}
+function segui(){location.hash==='#inizia'?apri():chiudi()}
+document.getElementById('vchi').onclick=function(){history.replaceState(null,'',location.pathname+location.search);chiudi()};
+ind.onclick=function(){mostra({1:'0',2:'1',3:'2',4:'3',s:'0',s2:'s'}[ora])};
+via.querySelectorAll('[data-va]').forEach(function(b){b.onclick=function(){mostra(b.dataset.va)}});
+document.getElementById('vform').onsubmit=function(e){e.preventDefault();var t=document.getElementById('vid').value,n=id(t),err=document.getElementById('verr');
+ if(!n){err.textContent=/\d/.test(t)?'Non sembra il tuo ID client. Non è il numero del conto.':'Scrivi il tuo ID client.';return}
+ err.textContent='';ricorda('id',n);parla(n);mostra('4')};
+document.querySelectorAll('a[href="#inizia"]').forEach(function(x){x.onclick=function(e){if(location.hash==='#inizia'){e.preventDefault();apri()}}});
+addEventListener('hashchange',segui);segui();
+})();
+</script>
 <div id="chat"><h4>Assistente Bull Room<small>automatico</small></h4><div id="righe"><p>Ciao! Hai domande sul bonus?</p></div><div id="dom"></div></div>
 <button id="fab" aria-label="Apri l’assistente"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></button>
 <script>
@@ -124,7 +179,7 @@ function eur(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,
 function bonus(v){return Math.min(v,1000)*1.5+Math.max(v-1000,0)*.2}
 function lim(n){return Math.max(0,Math.min(1,n))}
 
-var voci=['Bonus 150%','20% oltre i 1.000 €','Minimo 250 €','Nessun abbonamento','Sala sull’oro','Riepiloghi con gli stop'];
+var voci=['Bonus 150% tradabile','20% oltre i 1.000 €','Minimo 250 €','Nessun abbonamento','Sala sull’oro','Riepiloghi con gli stop'];
 var giro=voci.map(function(v){return'<span>'+v+'</span>'}).join('');$('nas').innerHTML=giro+giro+giro+giro;
 
 /* telefono: i messaggi arrivano uno alla volta */
@@ -168,7 +223,7 @@ function calc(){var v=+d.value;d.style.setProperty('--p',(v-250)/4750*100+'%');[
 d.oninput=calc;[].forEach.call(bott,function(x){x.onclick=function(){d.value=x.textContent;calc()}});scrivi(500);calc();
 
 /* assistente */
-var Q={'Quanto è il bonus?':'150% sui primi 1.000 € di deposito, 20% su quello che va oltre.','Deposito minimo?':'250 €.','Come lo attivo?':'Si attiva da solo quando depositi.','La sala costa?':'Nessun abbonamento: apri il conto dal mio link.','Si guadagna sicuro?':'No. Il trading è rischioso e puoi perdere il capitale.'};
+var Q={'Il bonus è tradabile?':'Sì: non è solo margine, ci fai trading.','Quanto è il bonus?':'150% sui primi 1.000 € di deposito, 20% su quello che va oltre.','Deposito minimo?':'250 €.','Come lo attivo?':'Si attiva da solo quando depositi.','La sala costa?':'Nessun abbonamento: apri il conto dal nostro link.','Si guadagna sicuro?':'No. Il trading è rischioso e puoi perdere il capitale.'};
 var righe=$('righe');function dici(t,k){var p=document.createElement('p');p.textContent=t;p.className=k||'';righe.appendChild(p);righe.scrollTop=righe.scrollHeight}
 Object.keys(Q).forEach(function(q){var x=document.createElement('button');x.textContent=q;x.onclick=function(){dici(q,'io');setTimeout(function(){dici(Q[q])},450)};$('dom').appendChild(x)});
 $('fab').onclick=function(){$('chat').classList.toggle('on')};
